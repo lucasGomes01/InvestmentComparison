@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/InvestmentComparison.Api/InvestmentComparison.Api.csproj" />
+    <Project Path="src/InvestmentComparison.Application/InvestmentComparison.Application.csproj" />
+    <Project Path="src/InvestmentComparison.Domain/InvestmentComparison.Domain.csproj" />
+    <Project Path="src/InvestmentComparison.Infrastructure/InvestmentComparison.Infrastructure.csproj" />
+    <Project Path="src/InvestmentComparison.PdfWorker/InvestmentComparison.PdfWorker.csproj" />
+    <Project Path="src/InvestmentComparison.SimulationWorker/InvestmentComparison.SimulationWorker.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/InvestmentComparison.Application.Tests/InvestmentComparison.Application.Tests.csproj" />
+    <Project Path="tests/InvestmentComparison.Domain.Tests/InvestmentComparison.Domain.Tests.csproj" />
+    <Project Path="tests/InvestmentComparison.Integration.Tests/InvestmentComparison.Integration.Tests.csproj" />
+  </Folder>
+</Solution>

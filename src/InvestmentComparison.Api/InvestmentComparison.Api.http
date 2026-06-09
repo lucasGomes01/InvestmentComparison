@@ -1,0 +1,6 @@
+@InvestmentComparison.Api_HostAddress = http://localhost:5217
+
+GET {{InvestmentComparison.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
